@@ -176,13 +176,13 @@ Cada cenário foi repetido **30 vezes** com sementes diferentes (5000 a 5029), c
 
 ### 5.1. Cenário base
 
-![Evolução da fila](fila_tempo.png)
+![Evolução da fila](imagens/fila_tempo.png)
 
 Com ρ = 0,67, o laboratório funciona com folga: espera média de **1,3 min**, **64%** das amostras sem esperar, ocupação média de 66% e fila média de 0,44. O tempo de resposta (9,3 min) é quase só o tempo de análise. Há fila em **picos curtos** porque as chegadas aleatórias formam rajadas.
 
 | Ocupação por máquina | Histograma das esperas |
 |---|---|
-| ![Ocupação](ocupacao.png) | ![Esperas](histograma_esperas.png) |
+| ![Ocupação](imagens/ocupacao.png) | ![Esperas](imagens/histograma_esperas.png) |
 
 A primeira máquina trabalha mais do que a última porque o programa escolhe sempre a primeira que estiver livre. O histograma é muito assimétrico: muitas esperas nulas e poucas longas.
 
@@ -199,7 +199,7 @@ Um aumento de 50% da procura (20 para 30) multiplica a espera por mais de 10. A 
 
 ### 5.3. Estudo de gargalos
 
-![Estudo de gargalos](gargalos.png)
+![Estudo de gargalos](imagens/gargalos.png)
 
 Taxa de chegada de 10 a 60/h, 4 máquinas, 10 repetições por ponto:
 
